@@ -1,0 +1,125 @@
+/* ===== Reset Default Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Page Background ===== */
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: linear-gradient(120deg, #e6894b, rgb(239, 46, 220));
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+/* ===== Contact Form Container ===== */
+.contact-form {
+  background: #ffffff;
+  padding: 40px 35px;
+  max-width: 420px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.contact-form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Title ===== */
+.contact-form h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: #2d3436;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Labels ===== */
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+/* ===== Inputs & Textarea ===== */
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #007bff;
+  background-color: #ffffff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* ===== Button ===== */
+button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #00b4d8, #007bff);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* ===== Error Message ===== */
+.error {
+  color: #d63031;
+  font-size: 0.9em;
+  margin-top: 5px;
+  padding-left: 2px;
+}
+
+/* ===== Success Message ===== */
+.success {
+  color: #00b894;
+  text-align: center;
+  margin-top: 18px;
+  font-weight: 600;
+  font-size: 1em;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 480px) {
+  .contact-form {
+    padding: 30px 20px;
+  }
+
+  .contact-form h2 {
+    font-size: 22px;
+  }
+}
